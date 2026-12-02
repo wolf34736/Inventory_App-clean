@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="40dp"
+        tools:context=".MainActivity">
+
+
+        <TextView
+            android:id="@+id/Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sales Tracker"
+            android:textSize="24sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:layout_editor_absoluteY="40dp"
+            android:layout_marginTop="24dp"
+            tools:ignore="MissingConstraints" />
+
+        <EditText
+            android:id="@+id/quantity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toBottomOf="@+id/Title"
+            android:gravity="left"
+            android:hint="Quantity"
+            android:padding="10dp"
+            tools:ignore="MissingConstraints" />
+
+        <Spinner
+            android:id="@+id/order"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="left"
+            android:padding="10dp"
+            app:layout_constraintTop_toBottomOf="@+id/quantity" />
+        <!--
+        <EditText
+            android:id="@+id/orderText"
+            android:hint="Order, Inventory, etsy, ..."
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="left"
+            android:padding="10dp"
+            app:layout_constraintTop_toBottomOf="@+id/quantity"
+            tools:layout_editor_absoluteX="0dp" />
+        replaced with spinner________________________________________-->
+
+        <EditText
+            android:id="@+id/price"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="left"
+            android:hint="Price"
+            android:padding="10dp"
+            app:layout_constraintTop_toBottomOf="@+id/order"
+            tools:layout_editor_absoluteX="0dp" />
+
+
+        <Spinner
+            android:id="@+id/product"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="left"
+            android:padding="10dp"
+            app:layout_constraintTop_toBottomOf="@+id/price" />
+        <!--
+        <EditText
+            android:id="@+id/product"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="left"
+            android:hint="Product"
+            app:layout_constraintTop_toBottomOf="@+id/price"
+            tools:layout_editor_absoluteX="-16dp" />
+        replaced with spinner________________________________________-->
+
+        <EditText
+            android:id="@+id/design"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="left"
+            android:hint="Design"
+            app:layout_constraintTop_toBottomOf="@+id/product" />
+
+        <Spinner
+            android:id="@+id/type"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="left"
+            android:padding="10dp"
+            app:layout_constraintTop_toBottomOf="@+id/design" />
+        <!--
+        <EditText
+            android:id="@+id/type"
+            android:hint="Type"
+            app:layout_constraintTop_toBottomOf="@+id/design"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="left"/>
+        replaced with spinner________________________________________-->
+
+        <Spinner
+            android:id="@+id/size"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="left"
+            android:padding="10dp"
+            app:layout_constraintTop_toBottomOf="@+id/type" />
+        <!--
+        <EditText
+            android:id="@+id/size"
+            android:hint="Size"
+            app:layout_constraintTop_toBottomOf="@+id/type"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="left"/>
+        replaced with spinner________________________________________-->
+
+
+        <EditText
+            android:id="@+id/productColor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="left"
+            android:hint="Product Color"
+            app:layout_constraintTop_toBottomOf="@+id/size" />
+
+        <Spinner
+            android:id="@+id/fit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="left"
+            android:padding="10dp"
+            app:layout_constraintTop_toBottomOf="@+id/productColor" />
+        <!--
+        <EditText
+            android:id="@+id/fit"
+            android:hint="Fit"
+            app:layout_constraintTop_toBottomOf="@+id/productColor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="left"/>
+         replace with spinner -->
+
+        <Spinner
+            android:id="@+id/payment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="left"
+            android:padding="10dp"
+            app:layout_constraintTop_toBottomOf="@+id/character" />
+        <!--
+        <EditText
+            android:id="@+id/payment"
+            android:hint="Cash, Credit, Check, ... "
+            app:layout_constraintTop_toBottomOf="@+id/character"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="left"/>
+        replace with spinner________________________________________-->
+
+        <EditText
+            android:id="@+id/notes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="left"
+            android:hint="Notes"
+            app:layout_constraintTop_toBottomOf="@+id/payment" />
+
+        <EditText
+            android:id="@+id/character"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="left"
+            android:hint="Design Color/Character/Other"
+            app:layout_constraintTop_toBottomOf="@+id/fit" />
+
+        <Button
+            android:id="@+id/send"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:onClick="send"
+            android:text="Send"
+            app:layout_constraintTop_toBottomOf="@+id/notes"
+            tools:ignore="MissingConstraints" />
+
+        <TextView
+            android:id="@+id/spacer"
+            android:layout_width="244dp"
+            android:layout_height="78dp"
+            android:text="Spacer"
+            android:textSize="24sp"
+            android:visibility="invisible"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/send"
+            tools:ignore="MissingConstraints" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
